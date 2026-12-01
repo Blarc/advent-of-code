@@ -1,0 +1,7 @@
+# Advent of Code 2025
+
+My solutions of the Advent of Code 2026 in **Java**.
+
+| Day | Name                      | Stars |
+|-----|---------------------------|:-----:|
+| 1   | [ Dusty Shed     ](day01) |  ★★   |

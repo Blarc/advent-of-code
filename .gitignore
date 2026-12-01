@@ -6,3 +6,5 @@ bin
 
 input.txt
 sample.txt
+*.class
+mise.toml
