@@ -2,6 +2,7 @@
 
 My solutions of the Advent of Code 2026 in **Java**.
 
-| Day | Name                      | Stars |
-|-----|---------------------------|:-----:|
-| 1   | [ Dusty Shed     ](day01) |  ★★   |
+| Day | Name                               | Stars |
+|-----|------------------------------------|:-----:|
+| 1   | [ Dusty Shed              ](day01) |  ★★   |
+| 2   | [ Fulminating Farmland    ](day02) |  ★★   |
