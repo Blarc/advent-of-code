@@ -9,3 +9,4 @@ My solutions of the Advent of Code 2026 in **Java**.
 | 3   | [ Foggy Forest            ](day03) |  ★★   |
 | 4   | [ Perilous Pier           ](day04) |  ★★   |
 | 5   | [ Rhythmic Factory        ](day05) |  ★★   |
+| 6   | [ Obscured Airfield       ](day06) |  ★★   |
